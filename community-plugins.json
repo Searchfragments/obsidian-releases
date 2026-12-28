@@ -86476,5 +86476,12 @@
     "author": "HyungSang",
     "description": "Show light snow or rain falling over your notes, or follow the real weather in your city. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "hyungsang-creator/obsidian-live-sky"
+  },
+  {
+    "id": "search-fragments",
+    "name": "Search Fragments",
+    "author": "Search Fragments",
+    "description": "Check notes and changed notes with Search Fragments: Found, Leads, Contradicted, or Not reachable, with web sources.",
+    "repo": "Searchfragments/obsidian-search-fragments"
   }
 ]
